@@ -18,7 +18,7 @@ const translations = {
     fullMonths: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
   },
   fr: {
-    dashboardTitle: "Moyennes Climatiques mensuelles de Toronto",
+    dashboardTitle: "Moyennes Climatiques Mensuelles de Toronto",
     graph1Title: "Moyennes Annuelles de",
     to: "à",
     startYear: "Année de Début:",
